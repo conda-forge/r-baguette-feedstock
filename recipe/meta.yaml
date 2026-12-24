@@ -3,7 +3,7 @@
 
 package:
   name: r-baguette
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fb8b00d5739bd14311da306c200ed4e80a28d8a169ba90ed470ad97104311635
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
